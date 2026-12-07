@@ -22,7 +22,7 @@
     "@tiptap/react": "^3.35.1",
     "@tiptap/starter-kit": "^3.35.1",
     "aws4fetch": "^1.0.20",
-    "minimatch": "^11.0.9",
+    "minimatch": "^11.0.10",
     "nanoid": "^6.0.2",
     "partykit": "^0.0.115",
     "partysocket": "^1.1.3",
